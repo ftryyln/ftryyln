@@ -1,11 +1,9 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1E1B4B,50:6D28D9,100:A855F7&height=170&section=header&text=Fitry%20Yuliani&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Backend%20%26%20Cloud%20Architect&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Fitry Yuliani Banner" />
-
-  <br/>
+  <h1>Fitry Yuliani</h1>
 
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=2600&pause=1600&color=A855F7&center=true&vCenter=true&width=720&lines=Full+Stack+Developer+%E2%80%94+Backend+Focused;Golang+%E2%80%A2+Next.js+15+%E2%80%A2+Cloud+Run+%E2%80%A2+Supabase;Building+Scalable+APIs+%26+Cloud-Native+Systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=22&duration=2600&pause=1600&color=A855F7&center=true&vCenter=true&width=900&lines=Full+Stack+Developer+(Backend+Focused);Golang+%E2%80%A2+Next.js+15+%E2%80%A2+Cloud+Run+%E2%80%A2+Supabase;Building+Scalable+APIs+%26+Cloud-Native+Systems" alt="Typing SVG" />
   </a>
 
   <p>
@@ -26,33 +24,27 @@
 
 ### `01.` About Me
 
-```go
-package main
-
-type Engineer struct {
-	Name       string
-	Role       string
-	Location   string
-	Focus      []string
-	Experience []string
-}
-
-var Fitry = Engineer{
-	Name:     "Fitry Yuliani",
-	Role:     "Full Stack Developer (Backend Focused)",
-	Location: "Indonesia",
-	Focus: []string{
-		"Scalable APIs & Microservices (Go, Node.js, Laravel)",
-		"Modern Web & SEO Architecture (Next.js 15, React, TypeScript)",
-		"Cloud Infrastructure (Google Cloud Run, Supabase, Docker)",
-	},
-	Experience: []string{
-		"Software Engineer @ Octobees (Niaga Tekno Asia)",
-		"Backend Intern @ Jabar Digital Service",
-		"Teacher's Award @ Hacktiv8 (Back End Golang)",
-	},
-}
-```
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Profile</strong><br/><br/>
+      <ul>
+        <li><strong>Role</strong> - Full Stack Developer <em>(Backend Focused)</em></li>
+        <li><strong>Location</strong> - Indonesia</li>
+        <li><strong>Core Focus</strong> - Scalable APIs, Microservices, Modern Web &amp; Multilingual SEO</li>
+        <li><strong>Cloud Stack</strong> - Google Cloud Run, Supabase &amp; Docker</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <strong>Experience &amp; Recognition</strong><br/><br/>
+      <ul>
+        <li><strong>Software Engineer</strong> @ Octobees <em>(Niaga Tekno Asia)</em></li>
+        <li><strong>Backend Intern</strong> @ Jabar Digital Service</li>
+        <li><strong>Teacher's Award</strong> @ Hacktiv8 <em>(Back End Golang)</em></li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -116,18 +108,18 @@ var Fitry = Engineer{
 <br/>
 
 **Mobile & Web Apps**
-- **[PiTrash Mobile App](https://github.com/ftryyln/pitrash-mobile)** — Sustainable waste collection service scheduler.
-- **[Pokedex Mobile App](https://github.com/ftryyln/pokedex-mobile)** — Dynamic Pokémon database with real-time API integration.
-- **[Birthday Quest Interactive](https://github.com/ftryyln/birthday-quest-interactive)** — Complex state React gaming experience.
-- **[TK Al-Muhajirin App](https://github.com/ftryyln/tk-al-muhajirin)** — Educational platform for student management.
-- **[FYBoost Game](https://github.com/ftryyln/matcha-cafe)** — Game boosting service with secure transaction handling.
+- **[PiTrash Mobile App](https://github.com/ftryyln/pitrash-mobile)**: Sustainable waste collection service scheduler.
+- **[Pokedex Mobile App](https://github.com/ftryyln/pokedex-mobile)**: Dynamic Pokémon database with real-time API integration.
+- **[Birthday Quest Interactive](https://github.com/ftryyln/birthday-quest-interactive)**: Complex state React gaming experience.
+- **[TK Al-Muhajirin App](https://github.com/ftryyln/tk-al-muhajirin)**: Educational platform for student management.
+- **[FYBoost Game](https://github.com/ftryyln/matcha-cafe)**: Game boosting service with secure transaction handling.
 
 **Specialized APIs & Internships**
-- **[Gym App API](https://github.com/ftryyln/gym-app-api)** — Fitness management with third-party BMI integration.
-- **[Hacktivagram API](https://github.com/ftryyln/hacktivagram)** — Social media engine with Clean Architecture.
-- **[Exposition Writing Coach](https://github.com/ftryyln/Cerpenalyzer-style-app)** — AI-driven text analysis.
-- **[The Carousel (Avoskin Internship)](https://github.com/ftryyln/avoskin-carousel)** — WordPress-integrated Go API with Docker.
-- **[Jabar Digital Academy (Intern)](https://github.com/ftryyln/jabar-digital-academy)** — Core Backend development for provincial digitalization.
+- **[Gym App API](https://github.com/ftryyln/gym-app-api)**: Fitness management with third-party BMI integration.
+- **[Hacktivagram API](https://github.com/ftryyln/hacktivagram)**: Social media engine with Clean Architecture.
+- **[Exposition Writing Coach](https://github.com/ftryyln/Cerpenalyzer-style-app)**: AI-driven text analysis.
+- **[The Carousel (Avoskin Internship)](https://github.com/ftryyln/avoskin-carousel)**: WordPress-integrated Go API with Docker.
+- **[Jabar Digital Academy (Intern)](https://github.com/ftryyln/jabar-digital-academy)**: Core Backend development for provincial digitalization.
 
 </details>
 
@@ -137,8 +129,8 @@ var Fitry = Engineer{
 
 <div align="center">
   <img src="https://streak-stats.demolab.com?user=ftryyln&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
-  <br/>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ftryyln&bg_color=0D1117&color=A855F7&line=A855F7&point=F8FAFC&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
+  <br/><br/>
+  <img src="https://ghchart.rshah.org/A855F7/ftryyln" alt="GitHub Contribution Chart" />
 </div>
 
 ---
