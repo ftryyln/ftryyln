@@ -12,7 +12,8 @@
   </p>
 
   <p>
-    <a href="https://github.com/ftryyln/portfolio-web" target="_blank"><img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=A855F7" alt="Portfolio" /></a>
+    <a href="https://kyutofit.tech/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-18181B?style=for-the-badge&logo=vercel&logoColor=A855F7" alt="Portfolio" /></a>
+    <a href="https://kyushop.com/" target="_blank"><img src="https://img.shields.io/badge/KyuShop-18181B?style=for-the-badge&logo=googlechrome&logoColor=A855F7" alt="KyuShop" /></a>
     <a href="https://www.linkedin.com/in/ftryyln/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-18181B?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
     <a href="https://www.instagram.com/ftryyln/" target="_blank"><img src="https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
     <a href="mailto:fitryyyuliani@gmail.com"><img src="https://img.shields.io/badge/Email-18181B?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
@@ -33,6 +34,7 @@
         <li><strong>Location</strong> - Indonesia</li>
         <li><strong>Core Focus</strong> - Scalable APIs, Microservices, Modern Web &amp; Multilingual SEO</li>
         <li><strong>Cloud Stack</strong> - Google Cloud Run, Supabase &amp; Docker</li>
+        <li><strong>Websites</strong> - <a href="https://kyutofit.tech/">kyutofit.tech</a> (Portfolio) · <a href="https://kyushop.com/">kyushop.com</a> (Business)</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -67,7 +69,7 @@
 
 ### `03.` Featured Work
 
-> Curated highlights from my [Portfolio Website](https://github.com/ftryyln/portfolio-web).
+> Curated highlights from [kyutofit.tech](https://kyutofit.tech/) and my official business [kyushop.com](https://kyushop.com/).
 
 <table>
   <tr>
