@@ -136,8 +136,9 @@ var Fitry = Engineer{
 ### `04.` GitHub Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ftryyln&show_icons=true&hide_border=true&bg_color=00000000&title_color=A855F7&icon_color=A855F7&text_color=94A3B8" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ftryyln&layout=compact&hide_border=true&bg_color=00000000&title_color=A855F7&text_color=94A3B8" alt="Top Languages" height="165" />
+  <img src="https://streak-stats.demolab.com?user=ftryyln&hide_border=true&background=0D1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7&sideLabels=94A3B8&dates=64748B&currStreakNum=F8FAFC&sideNums=F8FAFC" alt="GitHub Streak" />
+  <br/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ftryyln&bg_color=0D1117&color=A855F7&line=A855F7&point=F8FAFC&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution Activity Graph" />
 </div>
 
 ---
