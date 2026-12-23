@@ -32,7 +32,7 @@
       <ul>
         <li><strong>Role</strong> - Full Stack Developer <em>(Backend Focused)</em></li>
         <li><strong>Location</strong> - Indonesia</li>
-        <li><strong>Core Focus</strong> - Scalable APIs, Microservices, Modern Web &amp; Multilingual SEO</li>
+        <li><strong>Core Focus</strong> - Scalable APIs, Microservices, AI Integration, Modern Web &amp; Multilingual SEO</li>
         <li><strong>Cloud Stack</strong> - Google Cloud Run, Supabase &amp; Docker</li>
         <li><strong>Websites</strong> - <a href="https://kyutofit.tech/">kyutofit.tech</a> (Portfolio) · <a href="https://kyushop.com/">kyushop.com</a> (Business)</li>
       </ul>
@@ -53,17 +53,27 @@
 ### `02.` Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=go,ts,js,dart,python,php,nodejs,laravel,nextjs,react,tailwind,flutter,postgres,supabase,gcp,docker,kafka&perline=9&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=go,ts,js,python,dart,php,nodejs,nestjs,express,laravel,nextjs,react,svelte,vite,tailwind,flutter,postgres,mongodb,sqlite,redis,supabase,prisma,kafka,rabbitmq,gcp,docker,githubactions,nginx,vercel&perline=9&theme=dark" alt="Tech Stack Icons" />
 </div>
 
 <br/>
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Languages** | `Go` · `TypeScript` · `JavaScript` · `Dart` · `Python` · `PHP` |
-| **Backend & Messaging** | `Echo / Gin` · `Node.js` · `Laravel` · `Drizzle ORM` · `gRPC` · `Kafka` |
-| **Frontend & Mobile** | `Next.js 15` · `React` · `Tailwind CSS` · `Flutter` |
-| **Data & Cloud** | `PostgreSQL` · `Supabase` · `Google Cloud Run` · `Docker` |
+| **Languages** | `Go` · `TypeScript` · `JavaScript` · `Dart` · `Python` · `PHP` · `SQL` |
+| **Backend** | `Echo` · `Gin` · `Chi` · `NestJS` · `Fastify` · `Express` · `Laravel` · `REST` · `gRPC` |
+| **Frontend** | `Next.js 15` · `React` · `SvelteKit` · `Vite` · `Tailwind CSS` · `TanStack Query` · `Zustand` · `Zod` · `Framer Motion` |
+| **Mobile** | `Flutter` · `BLoC` · `Provider` · `GetX` · `Dio` |
+| **Database & ORM** | `PostgreSQL` · `MongoDB` · `SQLite` · `Redis` · `Supabase` · `GORM` · `Prisma` · `Drizzle ORM` |
+| **Messaging & Realtime** | `Kafka` · `RabbitMQ` · `WebSocket` · `Socket.IO` |
+| **Cloud & DevOps** | `Google Cloud Run` · `Docker` · `GitHub Actions` · `Nginx` · `Vercel` · `S3 / MinIO` |
+| **Testing & Docs** | `Testify` · `Jest` · `Vitest` · `Playwright` · `k6` · `Swagger` |
+| **AI** | `OpenAI API` · `Gemini API` · `Prompt Engineering` · `AI-Assisted Development` |
+| **Integrations** | `JWT Auth` · `Midtrans` · `Discord Bots` |
+
+**AI in practice**
+- **Customer chat assistants** - Gemini-powered live chat grounded in store information, with guardrails on what the model can access and say.
+- **Content tools** - Writing analysis and menu idea generators that turn prompts into structured output.
 
 ---
 
@@ -74,31 +84,67 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ftryyln/legend-of-ymir"><strong>Guild Management System</strong></a><br/>
+      <strong>Potopoto Studio</strong><br/>
+      <sub><code>Next.js 15</code> · <code>NestJS</code> · <code>Prisma</code> · <code>Redis</code> · <code>S3</code></sub><br/><br/>
+      Real-time event and studio photobooth platform in a monorepo, with an admin console, role-based access, galleries and print queue.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://kyushop.com/">Kyu Shop</a></strong><br/>
+      <sub><code>TypeScript</code> · <code>Express</code> · <code>Discord.js</code> · <code>Prisma</code> · <code>Gemini</code></sub><br/><br/>
+      Game top-up and voucher platform: web storefront, admin portal and Discord bot on one backend, with AI-assisted live chat.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Kyutrix POS</strong><br/>
+      <sub><code>Go</code> · <code>Echo</code> · <code>PostgreSQL</code> · <code>Redis</code> · <code>WebSocket</code></sub><br/><br/>
+      Multi-tenant restaurant POS with real-time kitchen display, idempotent orders, transactional outbox and Midtrans payments.
+    </td>
+    <td width="50%" valign="top">
+      <strong>Kyu Snack</strong><br/>
+      <sub><code>Go</code> · <code>SvelteKit</code> · <code>PostgreSQL</code> · <code>Gemini</code></sub><br/><br/>
+      Online snack store with a separate admin domain and a guardrailed AI chat assistant.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>CerpenAlyzer</strong><br/>
+      <sub><code>Next.js</code> · <code>OpenAI API</code> · <code>TypeScript</code></sub><br/><br/>
+      Creative writing mentor for students, with a guided six-step flow and instant AI feedback.
+    </td>
+    <td width="50%" valign="top">
+      <strong>AI Travel Concierge</strong><br/>
+      <sub><code>Flutter</code> · <code>BLoC</code> · <code>UI/UX</code></sub><br/><br/>
+      Voice-agent hotel booking app built with <a href="https://github.com/mur-ii">@mur-ii</a>. My part: design system, motion, frontend refinement and BLoC logic.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ftryyln/guild-management-platform"><strong>Guild Management System</strong></a><br/>
       <sub><code>Supabase</code> · <code>RBAC</code> · <code>Finance</code></sub><br/><br/>
       Supabase-first architecture for the Legend of Ymir guild, featuring role-based access control and financial tracking.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ftryyln/octobees-ecosystem"><strong>Octobees Ecosystem</strong></a><br/>
+      <strong>Octobees Ecosystem</strong><br/>
       <sub><code>Full Stack</code> · <code>Multilingual SEO</code></sub><br/><br/>
       Full-stack platform features including Affiliate Systems, Voucher logic, and Multilingual SEO architecture.
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/ftryyln/leads-generator"><strong>Leads Generator System</strong></a><br/>
+      <strong>Leads Generator System</strong><br/>
       <sub><code>Backend API</code> · <code>Python</code> · <code>Cloud Run</code></sub><br/><br/>
       Backend API paired with Python-based scraping workers deployed on Google Cloud Run.
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/ftryyln/final-project-h8-booktopia-1"><strong>Booktopia Microservices</strong></a><br/>
+      <strong>Booktopia Microservices</strong><br/>
       <sub><code>Go</code> · <code>gRPC</code> · <code>Kafka</code></sub><br/><br/>
       Scalable distributed backend with 6 services communicating asynchronously via gRPC and Kafka.
     </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <a href="https://github.com/ftryyln/dmd-shoes"><strong>DMD Shoes Platform</strong></a><br/>
+      <strong>DMD Shoes Platform</strong><br/>
       <sub><code>Storefront</code> · <code>Back-Office</code> · <code>SEO Automation</code></sub><br/><br/>
       High-fidelity storefront and back-office system with SEO automation and multi-language routing.
     </td>
@@ -106,22 +152,26 @@
 </table>
 
 <details>
-<summary><strong>Explore Full Portfolio Catalog (10 More Projects)</strong></summary>
+<summary><strong>Explore Full Portfolio Catalog (12 More Projects)</strong></summary>
 <br/>
 
 **Mobile & Web Apps**
-- **[PiTrash Mobile App](https://github.com/ftryyln/pitrash-mobile)**: Sustainable waste collection service scheduler.
-- **[Pokedex Mobile App](https://github.com/ftryyln/pokedex-mobile)**: Dynamic Pokémon database with real-time API integration.
-- **[Birthday Quest Interactive](https://github.com/ftryyln/birthday-quest-interactive)**: Complex state React gaming experience.
-- **[TK Al-Muhajirin App](https://github.com/ftryyln/tk-al-muhajirin)**: Educational platform for student management.
-- **[FYBoost Game](https://github.com/ftryyln/matcha-cafe)**: Game boosting service with secure transaction handling.
+- **PiTrash Mobile App**: Sustainable waste collection service scheduler.
+- **[Pokedex Mobile App](https://github.com/ftryyln/pokedex-mobile-app)**: Dynamic Pokémon database with real-time API integration.
+- **Birthday Quest Interactive**: Complex state React gaming experience.
+- **TK Al-Muhajirin App**: Educational platform for student management.
+- **[FYBoost Game](https://github.com/ftryyln/fyboost-gaming-marketplace)**: Game boosting service with secure transaction handling.
+
+**Public Repositories**
+- **[Gemini Cafe Chatbot](https://github.com/ftryyln/cafe-chatbot)**: Bilingual AI concierge built with Gemini, React and Node.js.
+- **[Hotel Booking Microservices](https://github.com/ftryyln/hotel-booking-ddd-microservices)**: Go services designed with DDD and Clean Architecture.
 
 **Specialized APIs & Internships**
-- **[Gym App API](https://github.com/ftryyln/gym-app-api)**: Fitness management with third-party BMI integration.
-- **[Hacktivagram API](https://github.com/ftryyln/hacktivagram)**: Social media engine with Clean Architecture.
-- **[Exposition Writing Coach](https://github.com/ftryyln/Cerpenalyzer-style-app)**: AI-driven text analysis.
-- **[The Carousel (Avoskin Internship)](https://github.com/ftryyln/avoskin-carousel)**: WordPress-integrated Go API with Docker.
-- **[Jabar Digital Academy (Intern)](https://github.com/ftryyln/jabar-digital-academy)**: Core Backend development for provincial digitalization.
+- **Gym App API**: Fitness management with third-party BMI integration.
+- **Hacktivagram API**: Social media engine with Clean Architecture.
+- **Exposition Writing Coach**: AI-driven text analysis.
+- **The Carousel (Avoskin Internship)**: WordPress-integrated Go API with Docker.
+- **Jabar Digital Academy (Intern)**: Core Backend development for provincial digitalization.
 
 </details>
 
